@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Untuk Salsa — 2027</title>
+<meta name="claude:search" content="Surat digital dalam amplop kertas. Ketuk amplopnya untuk membalik, membuka segel, dan membaca suratnya. Tampilan hangat dan minimalis dengan warna kertas, cokelat muda, dan biru pudar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--desk:#d9d3c8;--paper:#f8f5ee;--env:#cdb497;--env2:#c4a98a;--env3:#d5bea3;--inside:#8fa3b0;--ink:#3b3631;--soft:#6f665d;--blue:#647f94;--line:rgba(100,127,148,.16);--shadow:rgba(72,56,40,.24);
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E")}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--desk:#24282d;--shadow:rgba(0,0,0,.5);--soft:#b4ada4}}
+:root[data-theme=dark]{color-scheme:dark;--desk:#24282d;--shadow:rgba(0,0,0,.5);--soft:#b4ada4}
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--desk)}
+body{font-family:Poppins,system-ui,sans-serif;background:var(--grain),var(--desk);color:var(--ink);overflow-x:hidden}
+[hidden]{display:none!important}
+.hand{font-family:Caveat,cursive}
+
+#stage{min-height:92vh;min-height:92svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px;padding:24px}
+.float{animation:float 6s ease-in-out infinite;width:min(86vw,440px,100vh)}
+@keyframes float{50%{transform:translateY(-8px) rotate(.5deg)}}
+#env{display:block;width:100%;aspect-ratio:1.55;position:relative;border:0;background:none;padding:0;cursor:pointer;font:inherit;color:var(--ink);perspective:1100px;container-type:inline-size;transition:scale .3s}
+#env:hover{scale:1.015}#env:active{scale:.985}
+#env:focus-visible{outline:2px solid var(--blue);outline-offset:8px}
+.face{position:absolute;inset:0;filter:drop-shadow(0 16px 18px var(--shadow))}
+.layer{position:absolute;inset:0;background:var(--grain),var(--env)}
+#front .layer{border-radius:5px}
+#front .layer::after{content:"";position:absolute;inset:3.5cqw;border:1px solid rgba(59,54,49,.18)}
+.to{position:absolute;left:0;right:0;top:53%;text-align:center;font-size:9.4cqw;font-weight:600;white-space:nowrap}
+.stamp{position:absolute;right:7cqw;top:7cqw;width:15cqw;height:18cqw;background:var(--paper);padding:1.3cqw;rotate:3deg}
+.stamp i{display:grid;place-items:center;height:100%;background:var(--blue);color:#fff;font:600 6cqw Caveat,cursive}
+.mark{position:absolute;right:17cqw;top:9cqw;width:17cqw;height:17cqw;border:1.5px solid rgba(59,54,49,.45);border-radius:50%;display:grid;place-items:center;text-align:center;font:500 2.5cqw/1.5 Poppins,sans-serif;rotate:-12deg}
+#back .layer:first-child{background:var(--grain),var(--inside);border-radius:5px}
+#peek{position:absolute;left:7%;right:7%;top:30%;height:48%;background:var(--grain),var(--paper);z-index:2;display:grid;place-items:center;font-size:9cqw;box-shadow:0 0 12px rgba(0,0,0,.14)}
+.pocket{z-index:3;border-radius:0 0 5px 5px}
+.pl{clip-path:polygon(0 0,52% 58%,0 100%)}
+.pr{clip-path:polygon(100% 0,48% 58%,100% 100%)}
+.pb{clip-path:polygon(0 100%,50% 48%,100% 100%);background:var(--grain),var(--env3)}
+.pl,.pr{background:var(--grain),var(--env)}
+#flap{position:absolute;left:0;top:0;width:100%;height:60%;z-index:4;transform-origin:top;background:var(--grain),var(--env2);clip-path:polygon(0 0,100% 0,53% 97%,50% 100%,47% 97%)}
+#seal{position:absolute;left:50%;top:58%;width:15cqw;height:15cqw;translate:-50% -50%;z-index:5;border-radius:48% 52% 50% 50%/52% 48% 52% 48%;background:var(--blue);color:#f8f5ee;display:grid;place-items:center;font:600 9cqw Caveat,cursive;box-shadow:inset 0 0 0 1.3cqw rgba(255,255,255,.12),inset 0 -3px 6px rgba(0,0,0,.2),0 3px 7px rgba(0,0,0,.25)}
+.hint{font-size:.85rem;font-weight:300;color:var(--soft);text-align:center;transition:opacity .4s}
+
+#letter{max-width:640px;margin:0 auto;padding:36px 16px 56px}
+.sheet{background:var(--grain),var(--paper);padding:clamp(36px,8vw,68px) clamp(24px,8vw,68px);box-shadow:0 1px 2px var(--shadow),0 24px 48px -18px var(--shadow);border-radius:3px;position:relative}
+.sheet::before,.sheet::after{content:"";position:absolute;left:0;right:0;height:1px;top:33%;background:linear-gradient(90deg,transparent,rgba(90,70,50,.14),transparent)}
+.sheet::after{top:67%}
+.date{text-align:right;font-size:1.3rem;color:var(--blue)}
+h1{font-size:clamp(2.1rem,8vw,2.7rem);font-weight:600;margin:20px 0 4px}
+.sheet p:not(.date,.sign){font-weight:300;font-size:clamp(.95rem,2.6vw,1.02rem);line-height:2;margin-top:1.5em;color:var(--ink)}
+.sign{margin-top:36px;text-align:right;font-size:1.9rem;line-height:1.15;rotate:-2deg}
+.r{opacity:0;transform:translateY(8px);transition:opacity 1.1s ease,transform 1.1s ease}
+.r.in{opacity:1;transform:none}
+#again{display:block;margin:32px auto 0;font:400 .85rem Poppins,sans-serif;color:var(--soft);background:none;border:1px solid currentColor;border-radius:99px;padding:10px 22px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.float{animation:none}.r{opacity:1;transform:none;transition:none}}
+#prop{position:fixed;inset:0;display:grid;place-items:center;perspective:1400px;pointer-events:none;z-index:6}
+.fold{--w:min(84vw,380px,75vh);width:var(--w);transform-style:preserve-3d}
+.panel{height:calc(var(--w)*.36);position:relative;transform-style:preserve-3d}
+#top{transform-origin:bottom}#bot{transform-origin:top}
+.side{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:var(--grain),var(--paper);padding:14px 26px;font-size:1.7rem;box-shadow:0 12px 22px -14px var(--shadow)}
+.side.b{transform:rotateX(180deg);display:grid;place-items:center;font-size:2.1rem}
+.lines{height:100%;background:repeating-linear-gradient(transparent 0 19px,rgba(59,54,49,.16) 19px 20px,transparent 20px 23px)}
+.short{height:48%}
+</style>
+</head>
+<body>
+<main id="stage">
+  <div class="float" id="mover">
+    <button id="env" type="button" aria-label="Buka surat untuk Salsa">
+      <div class="face" id="front">
+        <div class="layer"></div>
+        <div class="mark">akhir<br>tahun<br>2026</div>
+        <div class="stamp"><i>2027</i></div>
+        <div class="to hand">Untuk Salsa — 2027</div>
+      </div>
+      <div class="face" id="back" hidden>
+        <div class="layer"></div>
+        <div id="peek" class="hand">Untuk Saa,</div>
+        <div class="layer pocket pl"></div><div class="layer pocket pr"></div><div class="layer pocket pb"></div>
+        <div id="flap"></div>
+        <div id="seal">S</div>
+      </div>
+    </button>
+  </div>
+  <p class="hint" id="hint">Ketuk amplopnya untuk membuka</p>
+</main>
+
+<article id="letter" hidden>
+  <div class="sheet">
+    <p class="date hand r">Akhir Desember 2026</p>
+    <h1 class="hand r" tabindex="-1">Untuk Saa,</h1>
+    <p class="r">Nggak kerasa ya Saa, bentar lagi udah mau ganti tahun aja. Jujur aku seneng banget kita masih bisa ngobrol sampai sekarang. Makasih ya udah mau buka kesempatan lagi buat kita saling komunikasi—hari-hari belakangan jadi kerasa jauh lebih seru dan hangat. Semoga di tahun depan pun kita tetap bisa terus ngobrol senyaman ini.</p>
+    <p class="r">Aku tahu belakangan ini kamu lagi sibuk banget—kerja, kuliah, ditambah lagi diklat yang pasti nguras tenaga. Wajar banget kalau di dalam hati kamu ngerasa capek, karena ngejalanin semuanya barengan emang nggak gampang. Tapi kamu hebat banget, Saa. Meskipun lagi capek, kamu tetap kuat dan selalu berusaha ngasih yang terbaik.</p>
+    <p class="r">Di tahun 2027 nanti, aku doain semoga semua urusan kamu makin dilancarin, sehat selalu, rezekinya lancar terus, dan selalu dikasih kemudahan setiap kali ketemu ujian yang berat. Semoga juga banyak hal baik dan kejutan yang bikin kamu senyum, sebagai hasil dari semua perjuangan kamu selama ini.</p>
+    <p class="r">Kamu juga udah tahu perasaan aku gimana, jadi kalau kapan-kapan lagi capek atau pengen cerita apa pun, nggak usah sungkan ya—aku selalu ada kok buat dengerin keluh kesah kamu.</p>
+    <p class="r">Makasih ya, Saa. Semoga kamu seneng baca tulisan ini dari aku hehe. Semangat selalu!</p>
+    <p class="sign hand r">dari aku</p>
+  </div>
+  <button id="again" type="button">Lipat lagi suratnya</button>
+</article>
+
+<div id="prop" hidden aria-hidden="true"><div class="fold">
+<div class="panel" id="top"><div class="side hand">Untuk Saa,<div class="lines short"></div></div><div class="side b hand">Untuk Saa</div></div>
+<div class="panel"><div class="side"><div class="lines"></div></div></div>
+<div class="panel" id="bot"><div class="side hand" style="text-align:right"><div class="lines short"></div>dari aku</div><div class="side b"></div></div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const env=$('env'),flap=$('flap'),peek=$('peek'),seal=$('seal'),mover=$('mover'),stage=$('stage'),letter=$('letter'),prop=$('prop'),top_=$('top'),bot=$('bot');
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let busy=false,made=[],io;
+const wait=ms=>new Promise(r=>setTimeout(r,calm?0:ms));
+function play(el,frames,ms,easing='cubic-bezier(.45,.05,.25,1)'){
+  const a=el.animate(frames,{duration:calm?1:ms,easing,fill:'forwards'});
+  made.push(a);return a.finished;
+}
+const rx=d=>({transform:`perspective(900px) rotateX(${d}deg)`}),ry=d=>({transform:`perspective(1100px) rotateY(${d}deg)`});
+const fz=(z,d)=>({transform:`translateZ(${z}px) rotateX(${d}deg)`});
+const flat=fz(0,0),topIn=fz(2,-180),botIn=fz(1,180);
+const near={opacity:0,transform:'translateY(-70px) scale(1)'},here={opacity:1,transform:'none'};
+
+env.onclick=async()=>{
+  if(busy)return;busy=true;
+  $('hint').style.opacity=0;mover.style.animationPlayState='paused';
+  await play(env,[ry(0),ry(90)],400,'ease-in');
+  $('front').hidden=true;$('back').hidden=false;
+  await play(env,[ry(-90),ry(0)],550,'ease-out');
+  await wait(300);
+  await play(seal,[{opacity:1,scale:1},{opacity:1,scale:1.12,offset:.35},{opacity:0,scale:.8}],600);
+  await play(flap,[rx(0),rx(90)],450,'ease-in');
+  flap.style.zIndex=1;flap.style.filter='brightness(.93)';
+  await play(flap,[rx(90),rx(180)],500,'ease-out');
+  play(mover,[{translate:'0 0'},{translate:'0 30%'}],1100);
+  await play(peek,[{transform:'translateY(0)'},{transform:'translateY(-110%)'}],1200);
+  play(top_,[topIn,topIn],1);play(bot,[botIn,botIn],1);
+  prop.hidden=false;
+  play(stage,[{opacity:1},{opacity:0}],600);
+  await play(prop,[near,here],750);
+  stage.hidden=true;await wait(250);
+  await play(top_,[topIn,flat],950);
+  await play(bot,[botIn,flat],950);
+  await wait(400);
+  letter.hidden=false;scrollTo(0,0);
+  play(prop,[here,{opacity:0,transform:'scale(1.06)'}],600).then(()=>prop.hidden=true);
+  await play(letter,[{opacity:0,transform:'translateY(24px)'},here],900);
+  let n=0;
+  io=new IntersectionObserver(es=>{n=0;es.forEach(e=>{if(e.isIntersecting){e.target.style.transitionDelay=(n++*.35)+'s';e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.r').forEach(el=>io.observe(el));
+  letter.querySelector('h1').focus({preventScroll:true});
+  busy=false;
+};
+
+$('again').onclick=async()=>{
+  if(busy)return;busy=true;
+  io&&io.disconnect();
+  await play(letter,[here,{opacity:0,transform:'translateY(-20px) scale(.94)'}],600);
+  letter.hidden=true;scrollTo(0,0);
+  play(top_,[flat,flat],1);play(bot,[flat,flat],1);
+  prop.hidden=false;
+  await play(prop,[{opacity:0,transform:'scale(1.06)'},here],500);
+  await play(bot,[flat,botIn],900);
+  await play(top_,[flat,topIn],900);
+  await wait(250);
+  stage.hidden=false;
+  play(stage,[{opacity:0},{opacity:1}],600);
+  await play(prop,[here,near],700);
+  prop.hidden=true;
+  play(mover,[{translate:'0 30%'},{translate:'0 0'}],1100);
+  await play(peek,[{transform:'translateY(-110%)'},{transform:'translateY(0)'}],1100);
+  await play(flap,[rx(180),rx(90)],450,'ease-in');
+  flap.style.zIndex=flap.style.filter='';
+  await play(flap,[rx(90),rx(0)],500,'ease-out');
+  await play(seal,[{opacity:0,scale:1.35},{opacity:1,scale:.94,offset:.7},{opacity:1,scale:1}],500);
+  await wait(350);
+  await play(env,[ry(0),ry(90)],400,'ease-in');
+  $('back').hidden=true;$('front').hidden=false;
+  await play(env,[ry(-90),ry(0)],550,'ease-out');
+  made.forEach(a=>a.cancel());made=[];
+  document.querySelectorAll('.r').forEach(el=>{el.classList.remove('in');el.style.transitionDelay=''});
+  mover.style.animationPlayState='';
+  $('hint').textContent='Ketuk untuk membacanya lagi';$('hint').style.opacity=1;
+  busy=false;
+};
+</script>
+</body>
+</html>
